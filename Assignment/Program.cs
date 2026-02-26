@@ -3,6 +3,18 @@
     //class PersonClass{ public string Name; }
     //struct PersonStruct{ public string Name; }
 
+
+    //part1 : Q2
+    //class Car
+    //{
+    //    public string Model;   // accessible
+    //    private double Price;  // not accessible outside
+    //    public void SetPrice(double p){ Price = p; }
+    //    public void Print(){ Console.WriteLine(Model + " - " + Price); }
+    //}
+
+
+
     internal class Program
     {
         static void Main(string[] args)
@@ -12,11 +24,11 @@
             //Part 1
             #region Q1 
             /// Q1 : Explain with code example how class and struct behave differently 
-           
+
             // class is reference type and struct is value type
             // class stored in heap and struct stored in stack
             // class support inheritance and struct does not support inheritance
-                    //ex-with code
+            //ex-with code
             //PersonClass p1 = new PersonClass();
             //p1.Name = "Ahmed";
             //PersonClass p2 = p1; // Reference
@@ -29,6 +41,18 @@
             //s2.Name = "Ali";
             //Console.WriteLine(s1.Name); // Output: Ahmed  --different value
 
+            #endregion
+
+
+            #region Q2
+            //Q2 : Explain the difference between public and private access modifiers with an example
+            // public : accessible from anywhere in the code
+            // private : accessible only inside the same class or struct
+           // Car c = new Car();
+           // c.Model = "BMW"; // accessible
+           //// c.Price = 1000; // Error: Price is private and cannot be accessed outside the class
+           // c.SetPrice(1000);
+           // c.Print();
             #endregion
         }
     }
