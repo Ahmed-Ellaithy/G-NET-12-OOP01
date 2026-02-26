@@ -48,11 +48,22 @@
             //Q2 : Explain the difference between public and private access modifiers with an example
             // public : accessible from anywhere in the code
             // private : accessible only inside the same class or struct
-           // Car c = new Car();
-           // c.Model = "BMW"; // accessible
-           //// c.Price = 1000; // Error: Price is private and cannot be accessed outside the class
-           // c.SetPrice(1000);
-           // c.Print();
+            // Car c = new Car();
+            // c.Model = "BMW"; // accessible
+            //// c.Price = 1000; // Error: Price is private and cannot be accessed outside the class
+            // c.SetPrice(1000);
+            // c.Print();
+            #endregion
+
+
+            #region Q3
+            // Q3 : Describe the steps to create and use a class library in Visual Studio.
+
+            // Create New Project , select Class Library template, give it a name and click Create.
+            // Add your class and methods , build the project to generate the DLL file.
+            // In your main project, right-click on References, select Add Reference, and browse to the DLL file of your class library.
+            // Use it with using LibraryNamespace; and create an instance of the class to call its methods.
+
             #endregion
         }
     }
