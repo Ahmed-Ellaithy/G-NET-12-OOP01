@@ -65,6 +65,14 @@
             // Use it with using LibraryNamespace; and create an instance of the class to call its methods.
 
             #endregion
+
+
+            #region Q4
+            //Q4 : What is a class library? Why do we use class libraries?
+
+            // class library is a project that contains reusable classes and methods that can be used in multiple applications
+            // why to use it : code reuse , better organization , separation of concerns , easier maintenance 
+            #endregion
         }
     }
 }
